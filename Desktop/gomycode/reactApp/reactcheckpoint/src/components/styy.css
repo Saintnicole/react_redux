@@ -1,0 +1,23 @@
+h2{
+    color: aqua;
+    padding: 8px 10px;
+    font-size: 32px;
+
+}
+p{
+    color: aqua;
+    padding: 0 10px;
+    font-size: 18px;
+}
+a{
+    color: aqua;
+    text-decoration: none;
+}
+.price-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 35px;
+    background:linear-gradient(to right, #020260, #02b9b9) ;
+
+}
