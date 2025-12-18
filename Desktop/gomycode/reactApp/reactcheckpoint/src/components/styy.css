@@ -4,6 +4,13 @@ h2{
     font-size: 32px;
 
 }
+
+/* Special decoration for the product title (Zara Hand bag text) */
+.product-name{
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-shadow: 0 0 6px rgba(0, 255, 255, 0.6);
+}
 p{
     color: aqua;
     padding: 0 10px;
