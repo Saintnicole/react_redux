@@ -2,6 +2,7 @@ import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import './PostDetails.css';
+const FALLBACK_IMAGE = 'https://via.placeholder.com/800x350?text=Sunrise+Blog';
 
 export default function PostDetails({ posts }) {
   const { id } = useParams();
@@ -38,7 +39,7 @@ export default function PostDetails({ posts }) {
           </header>
 
           <div className="post-image-container">
-            <img src={post.image} alt={post.title} className="post-hero-image" />
+            <img src={post.image || FALLBACK_IMAGE} alt={post.title} className="post-hero-image" />
           </div>
 
           <div className="post-content">
