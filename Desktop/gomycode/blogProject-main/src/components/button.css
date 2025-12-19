@@ -1,0 +1,28 @@
+.sunrise-btn {
+  padding: 10px 44px;          /* slim + long */
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+
+  background-color: #C9A227;
+  color: #0A1F44;
+
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Hover: soft elegance */
+.sunrise-btn:hover {
+  background-color: #b8971f;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(201, 162, 39, 0.35);
+}
+
+/* Click */
+.sunrise-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(201, 162, 39, 0.25);
+}
